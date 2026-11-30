@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 Panel {
@@ -14,7 +15,7 @@ Panel {
   readonly property var barIdentity: hostWidget || root
   readonly property string helperPath: Quickshell.env("HOME")
     + "/.config/omarchy/plugins/io.github.ol4vr.openrgb-presets/apply-preset"
-  readonly property color contentForeground: bar ? bar.foreground : Color.foreground
+  readonly property color contentForeground: bar ? bar.foreground : Commons.Color.foreground
   readonly property string contentFontFamily: bar ? bar.fontFamily : Style.font.family
 
   property string activePreset: "electric-sunrise"
